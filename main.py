@@ -18,8 +18,8 @@ from aiogram.types import Message, CallbackQuery, InlineKeyboardMarkup, InlineKe
 # =========================
 # CONFIGURATION
 # =========================
-BOT_TOKEN = "PASTE_BOT_TOKEN_HERE"
-ADMIN_IDS = [123456789]  # Replace with your numeric Telegram user ID
+BOT_TOKEN = "9151738007:AAGhidNC7Kjbia7rA-Ev6iAHv4yG6NjZtyI"
+ADMIN_IDS = [1045035429]  # Replace with your numeric Telegram user ID
 DB_PATH = "stakanscan.sqlite3"
 
 DEFAULT_THRESHOLD_USD = 800_000
